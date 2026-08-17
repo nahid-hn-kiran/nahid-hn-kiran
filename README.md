@@ -142,8 +142,11 @@ A full-stack platform for managing workspaces, teams, projects, tasks, comments,
 ## GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nahid-hn-kiran&show_icons=true&hide_border=true&theme=transparent" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nahid-hn-kiran&layout=compact&hide_border=true&theme=transparent" height="170" />
+  <img
+    src="https://github-stats-extended.vercel.app/api?username=nahid-hn-kiran"
+    height="170"
+    alt="Nahid Hasan's GitHub statistics"
+  />
 </p>
 
 ---
